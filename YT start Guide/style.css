@@ -1,0 +1,382 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #F5F5F5; /* Soft warm gray */
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.site-header {
+  background-color: #ff0000;
+  color: white;
+  padding: 1rem 0;
+}
+
+.logo a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.site-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 1rem;
+}
+
+.site-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ✅ Updated Hero Section with Background Image */
+.hero {
+  position: relative;
+  background-image: url('mb.jpg'); /* Replace with correct path if needed */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+.hero .overlay {
+  background-color: rgba(0, 0, 0, 0.5); /* dark overlay for readability */
+  padding: 5rem 2rem;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  background-color: #D32F2F; /* YouTube red */
+  color: white;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.services {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.service-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.service-box {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 2rem;
+  width: 280px;
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.service-box:hover {
+  transform: translateY(-5px);
+}
+
+.service-box img {
+  width: 60px;
+  margin-bottom: 1rem;
+}
+
+.service-box h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+  color: #ff4d4d;
+}
+
+.service-box p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.mission {
+  background-color: #fff;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.mission h2 {
+  margin-bottom: 1rem;
+}
+
+.resources {
+  padding: 2rem;
+}
+
+.resources ul {
+  list-style: none;
+  padding: 0;
+}
+
+.resources li {
+  margin-bottom: 0.5rem;
+}
+
+.resources a {
+  color: #ff0000;
+  text-decoration: none;
+}
+
+.site-footer {
+  background-color: #222;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Updated styles for background.html */
+.intro {
+  text-align: center;
+  padding: 5rem 2rem;
+  background-color: #FFE5D9; /* Pale peach */
+  color: #333333;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.intro h2 {
+  font-size: 2rem;
+  color: #388E3C; /* Deep green */
+  margin-bottom: 0.5rem;
+}
+
+.intro h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #333333;
+}
+
+.intro p {
+  font-size: 1rem;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  color: #555555;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-outline {
+  border: 2px solid #388E3C;
+  color: #388E3C;
+  background-color: transparent;
+  padding: 0.8rem 1.5rem;
+  font-weight: bold;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn-outline:hover {
+  background-color: #E8F5E9;
+}
+
+.tags {
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.tag-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.tag-list li {
+  background-color: #E3F2FD; /* Mist blue */
+  color: #333333;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.info {
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.visually-hidden {
+  position: absolute;
+  left: -9999px;
+}
+
+@media (max-width: 768px) {
+  .site-nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* New styles for activity.html */
+.form-section {
+  margin: 4rem 0;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.radio-group label {
+  background-color: #f0f0f0;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.radio-group input[type="radio"] {
+  margin-right: 0.5rem;
+}
+
+#quiz-result,
+#planner-output {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #2e7d32;
+}
+
+/* New styles for faqs.html */
+.faq-hero {
+  background: linear-gradient(135deg, #ff8a00, #ff6f00);
+  color: black;
+  text-align: center;
+  padding: 5rem 2rem;
+}
+
+.faq-hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.faq-hero p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+
+.btn-dark {
+  background-color: black;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.accordion details {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 1rem;
+  padding: 1rem;
+}
+
+.accordion summary {
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.accordion p {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: #
